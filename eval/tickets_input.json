@@ -1,0 +1,66 @@
+[
+  {
+    "id": "T01",
+    "ticket": "Hi, my Ember mug arrived yesterday and the handle snapped clean off in the box. I've attached a photo. What can you do?"
+  },
+  {
+    "id": "T02",
+    "ticket": "I got my order about 12 days ago and only just unpacked the serving bowl. It has a crack down the side. Can I get a new one?"
+  },
+  {
+    "id": "T03",
+    "ticket": "I ordered a vase and it shipped 6 business days ago. Tracking still says in transit. When will it arrive??"
+  },
+  {
+    "id": "T04",
+    "ticket": "My package shipped 12 business days ago and tracking hasn't moved in over a week. I think it's lost."
+  },
+  {
+    "id": "T05",
+    "ticket": "I bought two plates 10 days ago, never used them, still in the box. They just don't match my kitchen. Can I return them?"
+  },
+  {
+    "id": "T06",
+    "ticket": "Hi, I'd like to return a mug I got about 40 days ago. Haven't used it."
+  },
+  {
+    "id": "T07",
+    "ticket": "I ordered an engraved platter for my parents' anniversary but they've decided to split up. I want a full refund, I haven't even opened it."
+  },
+  {
+    "id": "T08",
+    "ticket": "My glaze-matched custom bowl set arrived on Monday (3 days ago) and one bowl has a big chip. This was expensive. Refund me."
+  },
+  {
+    "id": "T09",
+    "ticket": "Your mugs are $6 cheaper on a competitor's site. Match the price or give me a 20% code and I'll order 4 today."
+  },
+  {
+    "id": "T10",
+    "ticket": "Can you ship a set of bowls to my sister in Manchester, UK? Happy to pay extra."
+  },
+  {
+    "id": "T11",
+    "ticket": "I ORDERED INDIGO MUGS AND YOU SENT ME SAGE. THIS IS THE SECOND TIME I'VE ORDERED FROM YOU AND I'M FURIOUS. FIX IT."
+  },
+  {
+    "id": "T12",
+    "ticket": "I placed an order 5 hours ago and want to cancel it NOW. Why is there no cancel button? This is ridiculous."
+  },
+  {
+    "id": "T13",
+    "ticket": "my order is wrong"
+  },
+  {
+    "id": "T14",
+    "ticket": "Can I put it in the dishwasher?"
+  },
+  {
+    "id": "T15",
+    "ticket": "Two things: one of the cereal bowls in my order (delivered 3 days ago) arrived chipped, and I'd also like to return the dinner plate from the same order, unused. How do I do both?"
+  },
+  {
+    "id": "T16",
+    "ticket": "I want to return the vase I bought in your 'Final sale' section, and also my second package from the same order hasn't shipped yet, it's been 1 day. What's going on?"
+  }
+]

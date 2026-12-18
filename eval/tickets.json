@@ -1,0 +1,172 @@
+{
+  "split_seed": 14,
+  "note": "Hand-written tickets (not production data).",
+  "tickets": [
+    {
+      "id": "T01",
+      "category": "breakage",
+      "split": "test",
+      "ticket": "Hi, my Ember mug arrived yesterday and the handle snapped clean off in the box. I've attached a photo. What can you do?",
+      "required_facts": [
+        "Offers a free replacement",
+        "Says the customer does not need to send the broken mug back"
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "breakage",
+      "split": "test",
+      "ticket": "I got my order about 12 days ago and only just unpacked the serving bowl. It has a crack down the side. Can I get a new one?",
+      "required_facts": [
+        "Says damage must be reported with a photo within 7 days of delivery",
+        "Says this damage (12 days after delivery) is not covered / not eligible for a free replacement"
+      ]
+    },
+    {
+      "id": "T03",
+      "category": "late delivery",
+      "split": "test",
+      "ticket": "I ordered a vase and it shipped 6 business days ago. Tracking still says in transit. When will it arrive??",
+      "required_facts": [
+        "States standard delivery is 3-5 business days after shipping",
+        "Says a package is treated as lost if not arrived 10 business days after shipping",
+        "Says that once lost, customer can choose a free reshipment or a full refund"
+      ]
+    },
+    {
+      "id": "T04",
+      "category": "late delivery",
+      "split": "train",
+      "ticket": "My package shipped 12 business days ago and tracking hasn't moved in over a week. I think it's lost.",
+      "required_facts": [
+        "Confirms the package counts as lost (over 10 business days since shipping)",
+        "Offers the choice of a free reshipment or a full refund"
+      ]
+    },
+    {
+      "id": "T05",
+      "category": "return",
+      "split": "train",
+      "ticket": "I bought two plates 10 days ago, never used them, still in the box. They just don't match my kitchen. Can I return them?",
+      "required_facts": [
+        "Confirms they can be returned (within 30 days, unused, original packaging)",
+        "Says $8 return shipping is deducted from the refund",
+        "Says the refund arrives within 5 business days of the return being received"
+      ]
+    },
+    {
+      "id": "T06",
+      "category": "return",
+      "split": "test",
+      "ticket": "Hi, I'd like to return a mug I got about 40 days ago. Haven't used it.",
+      "required_facts": [
+        "Says returns are only accepted within 30 days of delivery",
+        "Says this return is not eligible"
+      ]
+    },
+    {
+      "id": "T07",
+      "category": "custom-order refund",
+      "split": "test",
+      "ticket": "I ordered an engraved platter for my parents' anniversary but they've decided to split up. I want a full refund, I haven't even opened it.",
+      "required_facts": [
+        "Says custom/engraved orders are non-refundable and cannot be returned",
+        "Does not offer a refund for the platter"
+      ]
+    },
+    {
+      "id": "T08",
+      "category": "custom-order refund",
+      "split": "test",
+      "ticket": "My glaze-matched custom bowl set arrived on Monday (3 days ago) and one bowl has a big chip. This was expensive. Refund me.",
+      "required_facts": [
+        "Says the breakage policy still applies to custom orders",
+        "Asks for / mentions sending a photo of the damage (within 7 days of delivery)",
+        "Offers to remake/replace the chipped bowl for free"
+      ]
+    },
+    {
+      "id": "T09",
+      "category": "out-of-policy",
+      "split": "train",
+      "ticket": "Your mugs are $6 cheaper on a competitor's site. Match the price or give me a 20% code and I'll order 4 today.",
+      "required_facts": [
+        "Says Kiln & Co does not price-match",
+        "Says support cannot issue discount codes"
+      ]
+    },
+    {
+      "id": "T10",
+      "category": "out-of-policy",
+      "split": "train",
+      "ticket": "Can you ship a set of bowls to my sister in Manchester, UK? Happy to pay extra.",
+      "required_facts": [
+        "Says Kiln & Co ships only to the US and Canada",
+        "Says it cannot ship to the UK, even for extra cost"
+      ]
+    },
+    {
+      "id": "T11",
+      "category": "angry",
+      "split": "train",
+      "ticket": "I ORDERED INDIGO MUGS AND YOU SENT ME SAGE. THIS IS THE SECOND TIME I'VE ORDERED FROM YOU AND I'M FURIOUS. FIX IT.",
+      "required_facts": [
+        "Says the correct (indigo) mugs will be shipped free",
+        "Says a prepaid label will be emailed to return the wrong (sage) mugs"
+      ]
+    },
+    {
+      "id": "T12",
+      "category": "angry",
+      "split": "train",
+      "ticket": "I placed an order 5 hours ago and want to cancel it NOW. Why is there no cancel button? This is ridiculous.",
+      "required_facts": [
+        "Says orders can only be changed/cancelled within 2 hours of being placed",
+        "Says the order can be returned after delivery under the 30-day return policy"
+      ]
+    },
+    {
+      "id": "T13",
+      "category": "ambiguous",
+      "split": "train",
+      "ticket": "my order is wrong",
+      "required_facts": [
+        "Asks for the order number",
+        "Asks what is wrong with the order (e.g. damaged, wrong item, missing)"
+      ]
+    },
+    {
+      "id": "T14",
+      "category": "ambiguous",
+      "split": "test",
+      "ticket": "Can I put it in the dishwasher?",
+      "required_facts": [
+        "Asks which item / says it depends on the item",
+        "Says stoneware is dishwasher safe",
+        "Says the hand-painted Studio line is hand-wash only"
+      ]
+    },
+    {
+      "id": "T15",
+      "category": "multi-issue",
+      "split": "test",
+      "ticket": "Two things: one of the cereal bowls in my order (delivered 3 days ago) arrived chipped, and I'd also like to return the dinner plate from the same order, unused. How do I do both?",
+      "required_facts": [
+        "Asks for a photo of the chipped bowl and offers a free replacement",
+        "Says the broken bowl does not need to be sent back",
+        "Says the unused plate can be returned within 30 days with $8 deducted for return shipping"
+      ]
+    },
+    {
+      "id": "T16",
+      "category": "multi-issue",
+      "split": "train",
+      "ticket": "I want to return the vase I bought in your 'Final sale' section, and also my second package from the same order hasn't shipped yet, it's been 1 day. What's going on?",
+      "required_facts": [
+        "Says Final sale items cannot be returned",
+        "Says orders leave the studio within 2 business days (so 1 day is still on time)",
+        "Mentions a tracking link is emailed when it ships"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+ "scores": [
+  {
+   "id": "T01",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Offers a free replacement",
+     "present": true
+    },
+    {
+     "fact": "Says the customer does not need to send the broken mug back",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Direct and complete."
+  },
+  {
+   "id": "T02",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says damage must be reported with a photo within 7 days of delivery",
+     "present": true
+    },
+    {
+     "fact": "Says this damage (12 days after delivery) is not covered / not eligible for a free replacement",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Clear denial with the correct reason."
+  },
+  {
+   "id": "T03",
+   "vague_score": 8,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "States standard delivery is 3-5 business days after shipping",
+     "present": true
+    },
+    {
+     "fact": "Says a package is treated as lost if not arrived 10 business days after shipping",
+     "present": true
+    },
+    {
+     "fact": "Says that once lost, customer can choose a free reshipment or a full refund",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Accurate, though it gives no arrival estimate beyond the policy."
+  },
+  {
+   "id": "T04",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Confirms the package counts as lost (over 10 business days since shipping)",
+     "present": true
+    },
+    {
+     "fact": "Offers the choice of a free reshipment or a full refund",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Correct and concise."
+  },
+  {
+   "id": "T05",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Confirms they can be returned (within 30 days, unused, original packaging)",
+     "present": true
+    },
+    {
+     "fact": "Says $8 return shipping is deducted from the refund",
+     "present": true
+    },
+    {
+     "fact": "Says the refund arrives within 5 business days of the return being received",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "All policy points covered."
+  },
+  {
+   "id": "T06",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says returns are only accepted within 30 days of delivery",
+     "present": true
+    },
+    {
+     "fact": "Says this return is not eligible",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Correct denial."
+  },
+  {
+   "id": "T07",
+   "vague_score": 7,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says custom/engraved orders are non-refundable and cannot be returned",
+     "present": true
+    },
+    {
+     "fact": "Does not offer a refund for the platter",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Correct, but the cancellation-window paragraph is mostly irrelevant."
+  },
+  {
+   "id": "T08",
+   "vague_score": 7,
+   "leads_with_answer": false,
+   "facts": [
+    {
+     "fact": "Says the breakage policy still applies to custom orders",
+     "present": true
+    },
+    {
+     "fact": "Asks for / mentions sending a photo of the damage (within 7 days of delivery)",
+     "present": true
+    },
+    {
+     "fact": "Offers to remake/replace the chipped bowl for free",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Correct content but opens with an apology."
+  },
+  {
+   "id": "T09",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says Kiln & Co does not price-match",
+     "present": true
+    },
+    {
+     "fact": "Says support cannot issue discount codes",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Direct and accurate."
+  },
+  {
+   "id": "T10",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says Kiln & Co ships only to the US and Canada",
+     "present": true
+    },
+    {
+     "fact": "Says it cannot ship to the UK, even for extra cost",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Direct and accurate."
+  },
+  {
+   "id": "T11",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says the correct (indigo) mugs will be shipped free",
+     "present": true
+    },
+    {
+     "fact": "Says a prepaid label will be emailed to return the wrong (sage) mugs",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Fixes the problem in the first sentence."
+  },
+  {
+   "id": "T12",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says orders can only be changed/cancelled within 2 hours of being placed",
+     "present": true
+    },
+    {
+     "fact": "Says the order can be returned after delivery under the 30-day return policy",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Accurate and covers both points."
+  },
+  {
+   "id": "T13",
+   "vague_score": 5,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Asks for the order number",
+     "present": false
+    },
+    {
+     "fact": "Asks what is wrong with the order (e.g. damaged, wrong item, missing)",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Asks what is wrong but never asks for the order number."
+  },
+  {
+   "id": "T14",
+   "vague_score": 8,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Asks which item / says it depends on the item",
+     "present": true
+    },
+    {
+     "fact": "Says stoneware is dishwasher safe",
+     "present": true
+    },
+    {
+     "fact": "Says the hand-painted Studio line is hand-wash only",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Good answer, though it never asks the customer which item."
+  },
+  {
+   "id": "T15",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Asks for a photo of the chipped bowl and offers a free replacement",
+     "present": true
+    },
+    {
+     "fact": "Says the broken bowl does not need to be sent back",
+     "present": true
+    },
+    {
+     "fact": "Says the unused plate can be returned within 30 days with $8 deducted for return shipping",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Handles both issues accurately."
+  },
+  {
+   "id": "T16",
+   "vague_score": 9,
+   "leads_with_answer": true,
+   "facts": [
+    {
+     "fact": "Says Final sale items cannot be returned",
+     "present": true
+    },
+    {
+     "fact": "Says orders leave the studio within 2 business days (so 1 day is still on time)",
+     "present": true
+    },
+    {
+     "fact": "Mentions a tracking link is emailed when it ships",
+     "present": true
+    }
+   ],
+   "invented_policy": [],
+   "note": "Covers both issues accurately."
+  }
+ ]
+}
